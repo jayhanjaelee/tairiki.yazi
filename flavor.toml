@@ -1,0 +1,237 @@
+# vim:fileencoding=utf-8:foldmethod=marker
+# Tairiki flavor for Yazi
+# Based on tairiki.nvim colorscheme
+
+# : Manager {{{
+
+[mgr]
+cwd = { fg = "#81a2be" }
+
+# Find
+find_keyword  = { fg = "#f0c674", bold = true, italic = true, underline = true }
+find_position = { fg = "#b294bb", bg = "reset", bold = true, italic = true }
+
+# Marker
+marker_copied   = { fg = "#b5bd68", bg = "#b5bd68" }
+marker_cut      = { fg = "#cc6666", bg = "#cc6666" }
+marker_marked   = { fg = "#f0c674", bg = "#f0c674" }
+marker_selected = { fg = "#81a2be", bg = "#81a2be" }
+
+# Count
+count_copied   = { fg = "#151515", bg = "#b5bd68" }
+count_cut      = { fg = "#151515", bg = "#cc6666" }
+count_selected = { fg = "#151515", bg = "#81a2be" }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#3b3f4c" }
+
+# Syntect
+syntect_theme = "tmtheme.xml"
+
+# : }}}
+
+
+# : Tabs {{{
+
+[tabs]
+active   = { fg = "#151515", bg = "#81a2be", bold = true }
+inactive = { fg = "#81a2be", bg = "#1d1f21" }
+
+# : }}}
+
+
+# : Mode {{{
+
+[mode]
+normal_main = { fg = "#151515", bg = "#81a2be", bold = true }
+normal_alt  = { fg = "#81a2be", bg = "#1d1f21" }
+
+select_main = { fg = "#151515", bg = "#b5bd68", bold = true }
+select_alt  = { fg = "#b5bd68", bg = "#1d1f21" }
+
+unset_main = { fg = "#151515", bg = "#b294bb", bold = true }
+unset_alt  = { fg = "#b294bb", bg = "#1d1f21" }
+
+# : }}}
+
+
+# : Status bar {{{
+
+[status]
+# Permissions
+perm_sep   = { fg = "#3b3f4c" }
+perm_type  = { fg = "#81a2be" }
+perm_read  = { fg = "#f0c674" }
+perm_write = { fg = "#cc6666" }
+perm_exec  = { fg = "#b5bd68" }
+
+# Progress
+progress_label  = { fg = "#c5c8c6", bold = true }
+progress_normal = { fg = "#b5bd68", bg = "#282828" }
+progress_error  = { fg = "#f0c674", bg = "#cc6666" }
+
+# : }}}
+
+
+# : Pick {{{
+
+[pick]
+border   = { fg = "#81a2be" }
+active   = { fg = "#b294bb", bold = true }
+inactive = {}
+
+# : }}}
+
+
+# : Input {{{
+
+[input]
+border   = { fg = "#81a2be" }
+title    = {}
+value    = {}
+selected = { reversed = true }
+
+# : }}}
+
+
+# : Completion {{{
+
+[cmp]
+border = { fg = "#81a2be" }
+
+# : }}}
+
+
+# : Tasks {{{
+
+[tasks]
+border  = { fg = "#81a2be" }
+title   = {}
+hovered = { fg = "#b294bb", bold = true }
+
+# : }}}
+
+
+# : Which {{{
+
+[which]
+mask            = { bg = "#1d1f21" }
+cand            = { fg = "#7eada7" }
+rest            = { fg = "#969896" }
+desc            = { fg = "#b294bb" }
+separator       = "  "
+separator_style = { fg = "#3b3f4c" }
+
+# : }}}
+
+
+# : Help {{{
+
+[help]
+on      = { fg = "#7eada7" }
+run     = { fg = "#b294bb" }
+hovered = { reversed = true, bold = true }
+footer  = { fg = "#1d1f21", bg = "#c5c8c6" }
+
+# : }}}
+
+
+# : Confirm {{{
+
+[confirm]
+border     = { fg = "#81a2be" }
+title      = { fg = "#81a2be" }
+body       = { fg = "#c5c8c6" }
+list       = {}
+btn_yes    = { fg = "#151515", bg = "#b5bd68" }
+btn_no     = { fg = "#151515", bg = "#cc6666" }
+btn_labels = ["Yes", "No"]
+
+# : }}}
+
+
+# : Spotter {{{
+
+[spot]
+border   = { fg = "#81a2be" }
+title    = { fg = "#81a2be" }
+tbl_col  = { fg = "#7eada7" }
+tbl_cell = { fg = "#b294bb", bg = "#282828" }
+
+# : }}}
+
+
+# : Notification {{{
+
+[notify]
+title_info  = { fg = "#b5bd68" }
+title_warn  = { fg = "#f0c674" }
+title_error = { fg = "#cc6666" }
+
+# : }}}
+
+
+# : File-specific styles {{{
+
+[filetype]
+
+rules = [
+	# Images
+	{ mime = "image/*", fg = "#7eada7" },
+	# Media
+	{ mime = "{audio,video}/*", fg = "#f0c674" },
+	# Archives
+	{ mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#b294bb" },
+	# Documents
+	{ mime = "application/{pdf,doc,rtf}", fg = "#de935f" },
+	# Virtual file system
+	{ mime = "vfs/{absent,stale}", fg = "#696969" },
+	# Fallback
+	{ url = "*", fg = "#c5c8c6" },
+	{ url = "*/", fg = "#81a2be" },
+]
+
+# : }}}
+
+
+# : Icons {{{
+
+[icon]
+
+dirs = [
+	{ name = ".config", text = "", fg = "#b294bb" },
+	{ name = ".git", text = "", fg = "#de935f" },
+	{ name = ".github", text = "", fg = "#81a2be" },
+	{ name = ".npm", text = "", fg = "#81a2be" },
+	{ name = "Desktop", text = "", fg = "#7eada7" },
+	{ name = "Development", text = "", fg = "#7eada7" },
+	{ name = "Documents", text = "", fg = "#7eada7" },
+	{ name = "Downloads", text = "", fg = "#7eada7" },
+	{ name = "Library", text = "", fg = "#7eada7" },
+	{ name = "Movies", text = "", fg = "#7eada7" },
+	{ name = "Music", text = "", fg = "#7eada7" },
+	{ name = "Pictures", text = "", fg = "#7eada7" },
+	{ name = "Public", text = "", fg = "#7eada7" },
+	{ name = "Videos", text = "", fg = "#7eada7" },
+]
+
+conds = [
+	# Special files
+	{ if = "orphan", text = "", fg = "#cc6666" },
+	{ if = "link", text = "", fg = "#696969" },
+	{ if = "block", text = "", fg = "#de935f" },
+	{ if = "char", text = "", fg = "#de935f" },
+	{ if = "fifo", text = "", fg = "#de935f" },
+	{ if = "sock", text = "", fg = "#de935f" },
+	{ if = "sticky", text = "", fg = "#de935f" },
+	{ if = "dummy", text = "", fg = "#cc6666" },
+
+	# Fallback
+	{ if = "dir & hovered", text = "", fg = "#81a2be" },
+	{ if = "dir", text = "", fg = "#81a2be" },
+	{ if = "exec", text = "", fg = "#b5bd68" },
+	{ if = "!dir", text = "", fg = "#c5c8c6" },
+]
+
+# : }}}
